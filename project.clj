@@ -7,6 +7,6 @@
   :managed-dependencies [[com.datomic/client-cloud "1.0.138"]]
   :dependencies [[org.clojure/clojure "1.12.8"]
                  [com.datomic/client-cloud]
-                 [diehard "0.11.13"]
+                 [diehard "0.12.1"]
                  [integrant "1.0.1"]]
   :repl-options {:init-ns duct.database.datomic})
